@@ -43,7 +43,7 @@ export default function Sidebar({
               onClick={() => onSelect(topic)}
               className="flex min-w-0 flex-1 items-center gap-3 p-3 text-left"
             >
-              <Hash size={18} />
+              {/* <Hash size={18} /> */}
               <span className="truncate text-sm">{topic}</span>
             </button>
 

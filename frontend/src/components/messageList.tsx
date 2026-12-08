@@ -1,6 +1,6 @@
 
 import { useEffect, useRef } from "react";
-import { MessageCircle } from "lucide-react";
+import logo from "../assets/MQTT_logo.png"
 import type { ChatMessage } from "../types";
 
 interface MessageListProps {
@@ -21,8 +21,8 @@ export default function MessageList({ messages, username }: MessageListProps) {
     <div className="flex-1 overflow-y-auto p-6 space-y-6">
       {messages.length === 0 ? (
         <div className="h-full flex flex-col items-center justify-center text-center">
-          <div className="bg-green-50 text-green-600 p-6 rounded-full">
-            <MessageCircle size={35} />
+          <div>
+            <img className="w-24" src={logo} alt="" />
           </div>
 
           <h3 className="font-bold text-xl mt-5">

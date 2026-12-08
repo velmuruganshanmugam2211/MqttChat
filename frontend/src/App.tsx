@@ -6,6 +6,7 @@ import ChatHeader from "./components/chatheader";
 import MessageList from "./components/messageList";
 import MessageInput from "./components/messageInput";
 import { socket } from "./service/socket";
+import logo from "../src/assets/MQTT_logo.png"
 
 export default function App() {
   const [username, setUsername] = useState(
@@ -167,9 +168,12 @@ export default function App() {
         ) : (
           <div className="flex flex-1 items-center justify-center p-5 text-center">
             <div>
-              <h2 className="text-xl font-semibold text-white">
-                Welcome to MQTT Chat
-              </h2>
+              <div className="flex gap-3 items-center justify-center">
+                <img className="w-10" src={logo} alt="" />
+                <h2 className="text-xl font-semibold text-white">
+                  Welcome to MQTT Chat
+                </h2>
+              </div>
               <p className="mt-2 text-sm text-slate-400">
                 Enter a topic on the left to join a chat room.
               </p>
